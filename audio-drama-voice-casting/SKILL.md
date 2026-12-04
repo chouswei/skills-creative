@@ -1,6 +1,10 @@
 ---
 name: audio-drama-voice-casting
-description: Use when setting up characters and casting voices for an AI-voiced kids' audio drama: eight character-setup sub-steps, done before dialogue and auditions, then choosing or designing voices, auditioning with the owner, keeping voices distinct, and locking them in a voice bible. Principles only.
+description: >-
+  Use when setting up characters and casting voices for an AI-voiced kids'
+  audio drama: eight character-setup sub-steps, done before dialogue and
+  auditions, then choosing or designing voices, auditioning with the owner,
+  keeping voices distinct, and locking them in a voice bible. Principles only.
 ---
 
 # Audio drama voice casting
