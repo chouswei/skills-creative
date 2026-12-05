@@ -1,6 +1,10 @@
 ---
 name: kids-audio-drama-production
-description: Use when turning a finished kids' story (ages 3–6) into a produced multi-voice audio drama (廣播劇) with AI voices. The end-to-end workflow, in six ordered steps: each names the skill to load, its inputs and outputs, its gate, and where the owner signs off. Principles only.
+description: >-
+  Use when turning a finished kids' story (ages 3–6) into a produced
+  multi-voice audio drama (廣播劇) with AI voices. The end-to-end workflow, in
+  six ordered steps: each names the skill to load, its inputs and outputs, its
+  gate, and where the owner signs off. Principles only.
 ---
 
 # Kids' audio drama production (workflow)

@@ -1,6 +1,11 @@
 ---
 name: audio-drama-tools
-description: Use when operating the tools for an AI-voiced audio drama: the voice-generation connector (speech, voice design, effects, music), a local speech-to-text check, the audio processing toolkit, and the working-file layout and backups. Tool, model and format names live only in the dated notes at the end. Principles only.
+description: >-
+  Use when operating the tools for an AI-voiced audio drama: the
+  voice-generation connector (speech, voice design, effects, music), a local
+  speech-to-text check, the audio processing toolkit, and the working-file
+  layout and backups. Tool, model and format names live only in the dated
+  notes at the end. Principles only.
 ---
 
 # Audio drama tools
